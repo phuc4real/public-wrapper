@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "version": 1,
+  "minAppVersion": "0.2.0",
+  "providers": {
+    "kkphim": {
+      "apiBase": "https://phimapi.com",
+      "imageHosts": ["phimimg.com"]
+    },
+    "vsmov": {
+      "apiBase": "https://vsmov.com/api",
+      "streamHosts": ["*.streamvsmov.com"]
+    },
+    "nguonc": {
+      "apiBase": "https://phim.nguonc.com"
+    }
+  }
+}
