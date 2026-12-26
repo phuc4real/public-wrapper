@@ -13,14 +13,15 @@ Vào trang **[Releases mới nhất](https://github.com/phuc4real/public-wrapper
 
 ## Tính năng chính
 
-- **Đa nền tảng:** Windows và Android với giao diện tối dịu mắt, tối ưu cho cả chuột/phím tắt lẫn cảm ứng.
-- **Trình phát tối ưu:** tua nhanh, đổi tốc độ, chế độ rạp, tuỳ chỉnh phụ đề (cỡ chữ, nền, lệch thời gian), hình trong hình (Picture-in-Picture).
-- **Cast ra TV (Android):** phát trực tiếp lên Chromecast / Android TV / Google TV kèm phụ đề.
-- **Yêu thích & Lịch sử dùng chung:** gom phim yêu thích, lịch sử xem và hàng *Xem tiếp* của mọi nguồn về một chỗ (gắn nhãn nguồn, mở phim khác nguồn sẽ tự chuyển sang nguồn đó); tự động báo khi phim yêu thích có tập mới.
-- **Nhiều nguồn phim:** dễ dàng chuyển đổi nguồn trong Cài đặt, tìm kiếm và lọc phim với cuộn vô hạn.
+- **Đa nền tảng:** Windows và Android với giao diện tối dịu mắt đạt chuẩn tương phản WCAG AA, tối ưu cho cả chuột/phím tắt lẫn thao tác cảm ứng.
+- **Trình phát tối ưu:** tua nhanh, đổi tốc độ, tuỳ chỉnh khung hình & tỉ lệ (`Vừa khung`, `Lấp đầy`, `Phóng nhẹ`, `Kéo giãn`; `16:9`, `4:3`, `21:9`), chế độ rạp kèm tab Thông tin, phụ đề tuỳ chỉnh (cỡ chữ, nền, lệch thời gian), bảng điều khiển bottom sheet gọn gàng trên điện thoại, hình trong hình (Picture-in-Picture).
+- **Cast ra TV (Android):** phát trực tiếp lên Chromecast / Android TV / Google TV kèm phụ đề và thanh tua ngay trên điện thoại.
+- **Yêu thích & Lịch sử dùng chung:** gom phim yêu thích, lịch sử xem và hàng *Xem tiếp* của mọi nguồn về một chỗ (gắn nhãn nguồn, lọc theo nguồn & tìm nhanh, hoàn tác khi xoá nhầm); tự động báo khi phim yêu thích có tập mới.
+- **Nhiều nguồn phim:** dễ dàng chuyển đổi nguồn trong Cài đặt, tìm kiếm có gợi ý trực tiếp và lọc kết hợp nhiều tiêu chí với cuộn vô hạn.
+- **Đồng bộ đám mây (tuỳ chọn):** ghép nối giữa Windows và Android chỉ bằng mã 6 số có mã hoá đầu cuối, hoặc dùng máy chủ riêng.
 - **Tuỳ chọn mạng:** hỗ trợ DNS an toàn (DoH) và proxy HTTP/HTTPS kèm nút kiểm tra kết nối trong Cài đặt.
 - **Riêng tư & sao lưu:** không cần tài khoản, không thu thập dữ liệu hay analytics; hỗ trợ xuất/nhập dữ liệu JSON.
-- **Tự cập nhật:** kiểm tra, tải và cài đặt bản mới trực tiếp trong **Cài đặt → Giới thiệu & cập nhật** trên cả Windows và Android.
+- **Tự cập nhật:** kiểm tra, tải và cài đặt bản mới (cùng cập nhật nhanh phần giao diện) trực tiếp trong **Cài đặt → Giới thiệu & cập nhật** trên cả Windows và Android.
 
 ## Hướng dẫn cài đặt
 
